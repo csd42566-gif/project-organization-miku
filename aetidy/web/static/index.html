@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aetidy-token" content="__AETIDY_TOKEN__">
+  <meta name="theme-color" content="#0b1628">
+  <title>Project Organization（ みく） · 本地工程库</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23266dff'/%3E%3Cpath d='M32 11c2 13 8 19 21 21-13 2-19 8-21 21-2-13-8-19-21-21 13-2 19-8 21-21Z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/detail.css">
+  <link rel="stylesheet" href="/static/detail-alt.css">
+</head>
+<body>
+  <div id="app" class="app-shell" data-view="home">
+    <a class="skip-link" href="#stage">跳到主要内容</a>
+    <header class="topbar">
+      <button type="button" class="brand" data-nav="home" aria-label="Project Organization（ みく） 工作台">
+        <span class="brand-mark" data-icon="spark" data-size="22"></span>
+        <span class="brand-word"><strong>Project Organization（ みく）</strong><small>AE PROJECT LIBRARY</small></span>
+      </button>
+      <nav class="main-nav" aria-label="主要导航">
+        <button type="button" class="nav-item is-active" data-nav="home">
+          <span data-icon="home" data-size="17"></span><span>工作台</span>
+        </button>
+        <button type="button" class="nav-item" data-nav="library">
+          <span data-icon="library" data-size="17"></span><span>工程库</span>
+        </button>
+      </nav>
+      <span class="topbar-space"></span>
+      <div class="connection-pill" id="connection-pill" data-state="syncing" role="status" aria-live="polite">
+        <i></i><span id="connection-text">正在连接本地库</span>
+      </div>
+      <button type="button" class="icon-button" id="settings-btn" aria-label="界面设置" title="界面设置">
+        <span data-icon="settings" data-size="18"></span>
+      </button>
+      <button type="button" class="icon-button" id="refresh-btn" aria-label="刷新概览" title="刷新概览">
+        <span data-icon="refresh" data-size="18"></span>
+      </button>
+      <button type="button" class="icon-button" id="info-btn" aria-label="关于 Project Organization（ みく）" title="关于 Project Organization（ みく）">
+        <span data-icon="info" data-size="18"></span>
+      </button>
+      <div class="avatar" title="Project Organization（ みく） · 本地创作工作区" aria-label="Project Organization（ みく） 本地创作工作区">
+        <span data-icon="spark" data-size="19"></span>
+      </div>
+    </header>
+    <main id="stage" tabindex="-1">
+      <div class="boot-screen" role="status" aria-live="polite">
+        <span class="boot-mark" data-icon="spark" data-size="40"></span>
+        <strong>Project Organization（ みく）</strong>
+        <small>正在唤醒本地工程库…</small>
+      </div>
+    </main>
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+    <div id="overlay-root" hidden></div>
+  </div>
+  <noscript><div class="noscript">此界面需要启用 JavaScript 才能读取本地工程库。</div></noscript>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

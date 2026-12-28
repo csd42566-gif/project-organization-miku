@@ -1,0 +1,52 @@
+# Python bytecode, build output and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Local application data, secrets and databases
+data/
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Local development notes and tool caches
+/AGENTS.md
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+playwright-report/
+test-results/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local archives and logs
+*.log
+*.zip
+*.7z
+*.rar
+*.bak
+
+# Historical captures and exploratory prototypes (not part of the product)
+/docs/ui-preview/options/
+/docs/ui-preview/web-*.png
+/docs/ui-preview/home.png
+/docs/ui-preview/library.png
+/docs/ui-preview/detail.png
+/tools/preview_options.py
+
+# Working Windows files
+*.stackdump
